@@ -54,6 +54,24 @@ footer{padding:25px 7%;display:flex;justify-content:space-between;align-items:ce
 .menu{cursor:pointer}
 @media(prefers-reduced-motion:reduce){.btn,.headbtn,.store-cats a,.portal-card a{transition:none}}
 
+
+/* 3D NAVIGATION LINKS */
+nav a{
+ position:relative;display:inline-flex;align-items:center;justify-content:center;
+ padding:9px 13px;border:1px solid #ffffff24;border-radius:6px;
+ background:linear-gradient(180deg,#263746 0%,#14212c 100%);
+ color:#e8edf1;box-shadow:0 4px 0 #070c11,0 6px 12px #0007,inset 0 1px 0 #ffffff22;
+ transition:transform .14s ease,box-shadow .14s ease,color .14s ease;
+}
+nav a:hover{
+ color:var(--light);transform:translateY(-2px);
+ box-shadow:0 6px 0 #070c11,0 9px 16px #0008,inset 0 1px 0 #ffffff30;
+}
+nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #070c11,0 3px 7px #0008}
+@media(max-width:720px){
+ nav a{width:100%;justify-content:flex-start;padding:11px 14px}
+}
+
 </style></head>
 <body>
 <header><a class="brand" href="#home"><span class="mark">B</span><span>BLAINE <b>ROLEPLAY</b></span></a><button class="menu" id="menu">☰</button><nav id="nav"><a href="#home">الرئيسية</a><a href="#store">المتجر</a><a href="#account">حسابي</a><a href="#support">تذاكر الدعم</a><a href="#faq">الأسئلة</a><a href="#rules" class="rules-link">القوانين</a><a href="#applications">التقديمات</a></nav><a class="headbtn" href="#account">حساب اللاعب ↗</a></header>
